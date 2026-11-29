@@ -34,7 +34,7 @@
 <article class="doc">
   <h1 class="rise">Privacy policy</h1>
   <div class="prose">
-<p class="updated">Last updated: 17 November 2026</p>
+<p class="updated">Last updated: 28 November 2026</p>
 <p>This policy explains what Leblebi ("the app") does with data. It was written against what the app's code actually does, and every claim in it is checkable against the source.</p>
 <p>Leblebi is published by <strong>Kargaburga</strong>. Contact: <strong>tayfun.bilgi@gmail.com</strong></p>
 <h2 id="the-short-version">The short version</h2>
@@ -80,7 +80,8 @@
 <h2 id="permissions">Permissions</h2>
 <p>Leblebi requests three Android permissions of its own:</p>
 <ul><li><strong><code>VIBRATE</code></strong>: the small tap you feel when you touch a control. You can switch it off in Settings. It works entirely on your device and sends nothing anywhere.</li><li><strong><code>POST_NOTIFICATIONS</code></strong>: the reminder above, only if you switch it on.</li><li><strong><code>RECEIVE_BOOT_COMPLETED</code></strong>: sets your reminder again after the phone restarts, because Android clears scheduled reminders at a restart. It does nothing if reminders are off, works entirely on your device and sends nothing anywhere.</li></ul>
-<p>Network access comes from the advertising and Play Games components described above.</p>
+<p>The advertising and Play Games components described above add these. Leblebi's own code uses none of them:</p>
+<ul><li><strong><code>INTERNET</code></strong> and <strong><code>ACCESS_NETWORK_STATE</code></strong>: to load ads and connect to Play Games, and to check first that the phone is online.</li><li><strong><code>com.google.android.gms.permission.AD_ID</code></strong>: lets the ad components read your device's Advertising ID (see Advertising above).</li><li><strong><code>READ_BASIC_PHONE_STATE</code></strong>: basic phone information, such as the type of mobile network, which the ad components read. It gives no access to your phone number, calls or messages.</li><li><strong><code>ACCESS_ADSERVICES_TOPICS</code></strong> and <strong><code>ACCESS_ADSERVICES_ATTRIBUTION</code></strong>: Android's own ad services, which the ad components use to choose ads by broad interest topics and to measure whether an ad worked. You control them in Android Settings under Privacy, Ads.</li><li><strong><code>BIND_GET_INSTALL_REFERRER_SERVICE</code></strong>: lets the ad components ask Google Play how the app was installed, to measure whether an ad led to the install.</li><li><strong><code>WAKE_LOCK</code></strong> and <strong><code>FOREGROUND_SERVICE</code></strong>: let the ad components finish their short background tasks. They read nothing.</li><li><strong><code>app.leblebi.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code></strong>: an internal Android permission that only Leblebi itself holds, so that no other app can send it messages meant for it.</li></ul>
 <h2 id="children">Children</h2>
 <p>Leblebi is a word and dictionary game and contains no content directed at children, no chat, and no way for players to contact each other. It is not knowingly directed at children under 13, and the developer does not knowingly collect personal information from them.</p>
 <h2 id="data-deletion">Data deletion</h2>
